@@ -1,0 +1,51 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.content{
+    position: relative;
+    overflow: hidden;
+}
+.content img{
+    width: 100%;
+}
+.logo{
+   background-color: rgba(0, 0, 255, 0.363);
+   position: absolute;
+   top: 0;
+   right: 0;
+   left: 0;
+   bottom: 0;
+   color: white;
+   text-align: center;
+   opacity: 0;
+   transition:2s all ;
+
+}
+h2{
+    background-color: blueviolet;
+    padding: 20px;
+    transform: translateX(110%);
+
+}
+p{
+    margin-top: 30px;
+    transform: translateX(110%);
+
+}
+
+.content:hover .logo{
+    opacity: 1;
+    transform: rotate(-360deg);
+
+}
+.content:hover h2   {
+    transform: translate(0);
+    transition: 3s 2s all;
+}
+.content:hover p  {
+    transform: translate(0);
+    transition: 3s 5s all;
+    
+}
